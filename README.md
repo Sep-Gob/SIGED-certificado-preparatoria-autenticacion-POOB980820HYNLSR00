@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-POOB980820HYNLSR00
+POOB980820HYNLSR00
